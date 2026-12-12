@@ -44,7 +44,7 @@ def sales_vs_scores(data1: pd.DataFrame, data2: pd.DataFrame,
     plt.title("Global Sales vs. Metacritic Score")
     plt.xlabel("Metacritic Score")
     plt.ylabel("Global Sales (millions)")
-    plt.savefig("visuals/score_sales.png", bbox_inches='tight')
+    plt.savefig("score_sales.png", bbox_inches='tight')
 
 
 def genre_entries(data: pd.DataFrame, test: bool) -> None:
@@ -66,7 +66,7 @@ def genre_entries(data: pd.DataFrame, test: bool) -> None:
     plt.title("Entries per Genres")
     plt.xlabel("Genre")
     plt.ylabel("Entries")
-    plt.savefig("visuals/genre_entries.png", bbox_inches='tight')
+    plt.savefig("genre_entries.png", bbox_inches='tight')
 
 
 def genre_sales(data: pd.DataFrame, test: bool) -> None:
@@ -89,7 +89,7 @@ def genre_sales(data: pd.DataFrame, test: bool) -> None:
     plt.title("Global Sales vs Genres")
     plt.xlabel("Genre")
     plt.ylabel("Global Sales (millions)")
-    plt.savefig("visuals/genre_sales.png", bbox_inches='tight')
+    plt.savefig("genre_sales.png", bbox_inches='tight')
 
 
 def ip_vs_franchise(data1: pd.DataFrame, data2: pd.DataFrame,
@@ -128,7 +128,7 @@ def ip_vs_franchise(data1: pd.DataFrame, data2: pd.DataFrame,
     plt.title("New IPs vs Franchise Entries")
     ax.set_xticklabels(["New IPs", "Franchise Entries"])
     plt.ylabel("Global Sales (million)")
-    plt.savefig("visuals/ip_vs_franchise.png", bbox_inches="tight")
+    plt.savefig("ip_vs_franchise.png", bbox_inches="tight")
 
     if test:
         print("Franchise Entries Statistics Summary")
