@@ -16,9 +16,9 @@ def read_files() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame,
     into pandas dataframes. It also filters some of the dataframes and then
     returns the four dataframes.
     """
-    score_data = pd.read_csv("data/games.csv")
-    sales_data = pd.read_csv("data/Video_Games.csv")
-    final_series = pd.read_csv("data/video_games (2).csv")
+    score_data = pd.read_csv("games.csv")
+    sales_data = pd.read_csv("Video_Games.csv")
+    final_series = pd.read_csv("video_games (2).csv")
     final_genre = sales_data.copy()
 
     filter_missing = score_data[score_data["metascore"] != "tbd"]
